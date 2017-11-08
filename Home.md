@@ -6,6 +6,6 @@ A 3-2-1 strategy means having at least 3 total copies of your data, 2 of which a
 
 Intended Audience: Tech-savvy persons looking to create a secure, off-site backup to complete a 3-2-1 backup strategy
 
-Status: Prototype complete. Continuing development in "tracer-bullet" style
+Status: Prototype complete. Continuing development in "tracer-bullet" style. Estimated date for version 1.0: 12/10/2017.
 
 [1] [https://www.backblaze.com/blog/the-3-2-1-backup-strategy/](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/)
