@@ -1,0 +1,1 @@
+1. Check the Apache error.log file located in the logs directory
